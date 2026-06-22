@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cozy Apartment Sunday</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app">
+
+    <h1>🧦 Cozy Apartment Sunday</h1>
+
+    <p class="session-label">Rainy afternoon, lamp on, focus time</p>
+
+    <div class="timer-display">25:00</div>
+
+
+    <div class="controls">
+      <button id="startBtn">Start</button>
+      <button id="resetBtn">Reset</button>
+    </div>
+
+    <div class="modes">
+      <button class="mode active">Focus (25m)</button>
+      <button class="mode">Short break (5m)</button>
+      <button class="mode">Long break (15m)</button>
+    </div>
+
+    <div class="task-section">
+      <h2>Pinned to the corkboard</h2>
+      <input type="text" id="taskInput" placeholder="Add a task...">
+      <button id="addTaskBtn">Add</button>
+      <ul id="taskList"></ul>
+    </div>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
